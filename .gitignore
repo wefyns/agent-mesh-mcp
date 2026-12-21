@@ -1,0 +1,27 @@
+# Зависимости и сборка
+node_modules/
+*.tgz
+coverage/
+
+# Секреты: токен — только через переменную окружения
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Данные сервера, если MESH_HOME направлен внутрь репозитория
+.agent-mesh/
+*.tmp
+.lock/
+
+# Личные заметки и настройки
+START.txt
+.claude/settings.local.json
+
+# Логи, ОС и редакторы
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp

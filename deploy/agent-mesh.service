@@ -1,0 +1,25 @@
+[Unit]
+Description=agent-mesh — MCP-сервер переписки AI-агентов
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=agent-mesh
+WorkingDirectory=/opt/agent-mesh
+Environment=MESH_HOME=/var/lib/agent-mesh
+Environment=MESH_HOST=127.0.0.1
+Environment=MESH_PORT=7338
+# MESH_TOKEN=… — в /etc/agent-mesh.env (chmod 600)
+EnvironmentFile=/etc/agent-mesh.env
+ExecStart=/usr/bin/node /opt/agent-mesh/bin/agent-mesh.js start
+Restart=always
+RestartSec=2
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/agent-mesh
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

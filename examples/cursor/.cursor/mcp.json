@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agent-mesh": {
+      "url": "http://127.0.0.1:7338/mcp?project=shop&name=mobile&description=ios",
+      "headers": { "Authorization": "Bearer ${env:MESH_AUTH}" }
+    }
+  }
+}

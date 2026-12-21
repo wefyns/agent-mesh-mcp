@@ -1,0 +1,5 @@
+mesh.example.com {
+	reverse_proxy 127.0.0.1:7338 {
+		flush_interval -1
+	}
+}

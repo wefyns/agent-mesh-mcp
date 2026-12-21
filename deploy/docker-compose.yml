@@ -1,0 +1,13 @@
+# MESH_TOKEN=… docker compose -f deploy/docker-compose.yml up -d
+services:
+  agent-mesh:
+    build: ..
+    restart: unless-stopped
+    environment:
+      MESH_TOKEN: ${MESH_TOKEN:?задай MESH_TOKEN}
+    ports:
+      - "127.0.0.1:7338:7338"   # наружу — через reverse proxy с TLS
+    volumes:
+      - agent-mesh-data:/data
+volumes:
+  agent-mesh-data:

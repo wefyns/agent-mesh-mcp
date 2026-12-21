@@ -1,0 +1,27 @@
+{
+  "name": "agent-mesh",
+  "version": "0.1.0",
+  "description": "MCP server for peer-to-peer messaging between AI agents on different machines (frontend, backend, infra…), split by projects. Durable file-based inbox, long-poll waiting, at-least-once delivery with ack.",
+  "type": "module",
+  "bin": {
+    "agent-mesh": "bin/agent-mesh.js"
+  },
+  "main": "src/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wefyns/agent-mesh-mcp.git"
+  },
+  "homepage": "https://github.com/wefyns/agent-mesh-mcp#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/agent-mesh.js start",
+    "test": "node --test --test-concurrency=1 test/"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "agent-mesh": {
+      "serverUrl": "http://127.0.0.1:7338/mcp?project=shop&name=infra&description=ci",
+      "headers": { "Authorization": "Bearer YOUR_MESH_TOKEN" },
+      "timeoutSeconds": 3700
+    }
+  }
+}

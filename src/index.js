@@ -1,0 +1,6 @@
+export { createMeshServer, VERSION } from './mcp-server.js'
+export { serveHttp } from './http.js'
+export { Mesh, BROADCAST, DEFAULT_PROJECT } from './mesh.js'
+export { Store, MeshError } from './store.js'
+export { getSettings } from './settings.js'
+export { AGENT_GUIDE } from './protocol.js'

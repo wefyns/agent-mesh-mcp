@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "agent-mesh": {
+      "type": "http",
+      "url": "http://127.0.0.1:7338/mcp?project=shop&name=frontend&description=web",
+      "headers": { "Authorization": "Bearer ${MESH_TOKEN}" },
+      "timeout": 3700000
+    }
+  }
+}
